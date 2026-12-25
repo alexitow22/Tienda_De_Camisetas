@@ -1,0 +1,20 @@
+@page
+@model TiendaRopa.Controllers.CamisetasController.DetailsModel
+
+<h1>Camisetas Details</h1>
+
+<div>
+	<h4>@Model.Camiseta.Nombre</h4>
+	<hr />
+	<dl class="row">
+		<dt class="col-sm-2">Nombre</dt>
+		<dd class="col-sm-10">@Html.DisplayFor(model => model.Camiseta.Nombre)</dd>
+		<dt class="col-sm-2">Descripcion</dt>
+		<dd class="col-sm-10">@Html.DisplayFor(model => model.Camiseta.Descripcion)</dd>
+		<dt class="col-sm-2">Precio</dt>
+		<dd class="col-sm-10">@Html.DisplayFor(model => model.Camiseta.Precio)</dd>
+	</dl>
+</div>
+<p>
+	<a asp-page="/Camisetas">Back to List</a>
+</p>

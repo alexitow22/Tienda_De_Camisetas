@@ -1,0 +1,132 @@
+﻿
+/* Fondo general */
+body {
+    background-color: #f5f6fa;
+}
+
+/* Título */
+h1 {
+    color: #1a1a2e;
+    font-weight: 700;
+    font-size: 32px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+/* Botón crear */
+p a {
+    display: inline-block;
+    background-color: #292943;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+    p a:hover {
+        background-color: #6c63ff;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 12px rgba(108, 99, 255, 0.2);
+    }
+
+/* Tabla */
+.table {
+    width: 100%;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border-collapse: separate;
+    border-spacing: 0;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+    /* Cabecera */
+    .table thead {
+        background-color: #292943;
+        color: white;
+    }
+
+        .table thead th {
+            padding: 18px 15px;
+            font-weight: 600;
+            font-size: 14px;
+            border: none;
+            white-space: nowrap;
+        }
+
+    /* Filas */
+    .table tbody tr {
+        transition: background-color 0.2s ease;
+    }
+
+        .table tbody tr:hover {
+            background-color: #f0efff;
+        }
+
+    .table tbody td {
+        padding: 15px;
+        vertical-align: middle;
+        color: #44445a;
+        border-bottom: 1px solid #eeeef2;
+        font-size: 14px;
+    }
+
+    /* Imágenes */
+    .table tbody img {
+        width: 85px !important;
+        height: 85px !important;
+        object-fit: cover;
+        border-radius: 10px;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+        transition: transform 0.3s ease;
+    }
+
+        .table tbody img:hover {
+            transform: scale(1.08);
+        }
+
+    /* Enlaces de acciones */
+    .table tbody td a {
+        display: inline-block;
+        color: #6c63ff;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.2s;
+    }
+
+        .table tbody td a:hover {
+            color: #292943;
+            text-decoration: underline;
+        }
+
+    /* Última columna */
+    .table tbody td:last-child {
+        white-space: nowrap;
+    }
+
+    /* Eliminar bordes innecesarios */
+    .table tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .table tbody td,
+    .table thead th {
+        padding: 12px;
+    }
+}

@@ -1,0 +1,56 @@
+@model TiendaRopa.Models.Camisetas
+
+@{
+    ViewData["Title"] = "Detalles del producto";
+}
+
+<link rel="stylesheet" href="~/css/Details.css" />
+
+<div class="producto-container">
+
+    <div class="producto-imagen">
+        <img src="@Model.Imagen" alt="@Model.Nombre" />
+    </div>
+
+    <div class="producto-info">
+
+        <span class="producto-etiqueta">PRODUCTO DISPONIBLE</span>
+
+        <h1>@Model.Nombre</h1>
+
+        <p class="producto-descripcion">
+            @Model.Descripcion
+        </p>
+
+        <div class="producto-precio">
+            @Model.Precio.ToString("C")
+        </div>
+
+        <hr />
+
+        <div class="producto-caracteristicas">
+
+            <div class="caracteristica">
+                <span>Color</span>
+                <strong>@Model.Color</strong>
+            </div>
+
+            <div class="caracteristica">
+                <span>Talla</span>
+                <strong>@Model.Talla</strong>
+            </div>
+
+        </div>
+
+        <div class="producto-acciones">
+            
+           
+            <a asp-action="Index" class="btn-volver">
+                Volver a la tienda
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,129 @@
+﻿
+/* Fondo general */
+body {
+    background-color: #f5f6fa;
+}
+
+/* Título */
+h1 {
+    color: #1a1a2e;
+    font-weight: 700;
+    font-size: 32px;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+h4 {
+    color: #777;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/* Separador */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin-bottom: 30px;
+}
+
+/* Contenedor del formulario */
+.row {
+    display: flex;
+    justify-content: center;
+}
+
+.col-md-4 {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* Etiquetas */
+.control-label {
+    color: #292943;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+/* Grupos */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Campos */
+.form-control {
+    border: 1px solid #dfe1e8;
+    border-radius: 8px;
+    padding: 11px 13px;
+    height: auto;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background-color: #fafbfc;
+}
+
+    .form-control:focus {
+        border-color: #6c63ff;
+        box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.12);
+        background-color: white;
+        outline: none;
+    }
+
+/* Botón */
+.btn-primary {
+    background-color: #292943;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 5px;
+}
+
+    .btn-primary:hover {
+        background-color: #6c63ff;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 12px rgba(108, 99, 255, 0.25);
+    }
+
+/* Enlaces */
+a {
+    color: #6c63ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+    a:hover {
+        color: #292943;
+        text-decoration: none;
+    }
+
+/* Enlace volver */
+body > div a {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* Errores */
+.text-danger {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Adaptación móvil */
+@media (max-width: 576px) {
+    .col-md-4 {
+        padding: 22px;
+        margin: 0 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}

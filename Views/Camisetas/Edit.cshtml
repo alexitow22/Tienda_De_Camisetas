@@ -1,0 +1,26 @@
+@page
+@model TiendaRopa.Controllers.CamisetasController.EditModel
+
+<h1>Edit Camiseta</h1>
+
+<form asp-page="/Camisetas/Edit" method="post">
+	<input type="hidden" asp-for="Camiseta.Id" />
+	<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+	<div class="form-group">
+		<label asp-for="Camiseta.Nombre"></label>
+		<input asp-for="Camiseta.Nombre" class="form-control" />
+		<span asp-validation-for="Camiseta.Nombre" class="text-danger"></span>
+	</div>
+	<div class="form-group">
+		<label asp-for="Camiseta.Descripcion"></label>
+		<input asp-for="Camiseta.Descripcion" class="form-control" />
+		<span asp-validation-for="Camiseta.Descripcion" class="text-danger"></span>
+	</div>
+	<div class="form-group">
+		<label asp-for="Camiseta.Precio"></label>
+		<input asp-for="Camiseta.Precio" class="form-control" />
+		<span asp-validation-for="Camiseta.Precio" class="text-danger"></span>
+	</div>
+	<button type="submit" class="btn btn-primary">Save</button>
+	<a asp-page="/Camisetas" class="btn btn-secondary">Back to List</a>
+</form>

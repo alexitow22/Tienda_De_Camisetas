@@ -1,0 +1,132 @@
+﻿
+body {
+    background-color: #eaeded;
+    font-family: Arial, sans-serif;
+    color: #0f1111;
+}
+
+.editar-container {
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 35px 45px;
+    background: white;
+    border: 1px solid #d5d9d9;
+    border-radius: 12px;
+}
+
+.editar-cabecera h1 {
+    font-size: 29px;
+    font-weight: 600;
+    color: #0f1111;
+    margin-bottom: 8px;
+}
+
+.editar-cabecera p {
+    color: #565959;
+    font-size: 14px;
+}
+
+.editar-container hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+.editar-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+}
+
+    .form-group label {
+        font-size: 14px;
+        font-weight: 600;
+        color: #0f1111;
+        margin-bottom: 8px;
+    }
+
+.form-control {
+    border: 1px solid #888c8c;
+    border-radius: 7px;
+    padding: 12px 14px;
+    font-size: 14px;
+    background: white;
+    height: auto;
+}
+
+    .form-control:focus {
+        border-color: #007185;
+        box-shadow: 0 0 4px rgba(0, 113, 133, 0.3);
+        outline: none;
+    }
+
+.editar-fila {
+    display: flex;
+    gap: 20px;
+}
+
+    .editar-fila .form-group {
+        flex: 1;
+    }
+
+.editar-acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.btn-guardar {
+    background: #ffd814;
+    border: 1px solid #fcd200;
+    border-radius: 25px;
+    padding: 13px;
+    font-weight: 600;
+    color: #0f1111;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .btn-guardar:hover {
+        background: #f7ca00;
+    }
+
+.btn-volver {
+    text-align: center;
+    background: white;
+    border: 1px solid #adb1b8;
+    border-radius: 25px;
+    padding: 13px;
+    color: #0f1111;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+    .btn-volver:hover {
+        background: #f7f8f8;
+        color: #0f1111;
+        text-decoration: none;
+    }
+
+.text-danger {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+    .editar-container {
+        margin: 20px 10px;
+        padding: 25px 20px;
+    }
+
+    .editar-fila {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

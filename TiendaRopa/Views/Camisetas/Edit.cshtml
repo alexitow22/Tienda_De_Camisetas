@@ -1,0 +1,84 @@
+@model TiendaRopa.Models.Camisetas
+
+@{
+    ViewData["Title"] = "Editar producto";
+}
+
+<link rel="stylesheet" href="~/css/Edit.css" />
+
+<div class="editar-container">
+
+    <div class="editar-cabecera">
+        <h1>Editar producto</h1>
+        <p>Actualiza la información de tu camiseta.</p>
+    </div>
+
+    <hr />
+
+    <div class="row">
+        <div class="col-md-12">
+
+            <form asp-action="Edit">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <input type="hidden" asp-for="Id" />
+
+                <div class="editar-formulario">
+
+                    <div class="form-group">
+                        <label asp-for="Nombre">Nombre del producto</label>
+                        <input asp-for="Nombre" class="form-control" />
+                        <span asp-validation-for="Nombre" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Descripcion">Descripción</label>
+                        <input asp-for="Descripcion" class="form-control" />
+                        <span asp-validation-for="Descripcion" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Precio">Precio (€)</label>
+                        <input asp-for="Precio" class="form-control" />
+                        <span asp-validation-for="Precio" class="text-danger"></span>
+                    </div>
+
+                    <div class="editar-fila">
+                        <div class="form-group">
+                            <label asp-for="Color">Color</label>
+                            <input asp-for="Color" class="form-control" />
+                            <span asp-validation-for="Color" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label asp-for="Talla">Talla</label>
+                            <input asp-for="Talla" class="form-control" />
+                            <span asp-validation-for="Talla" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Imagen">Imagen del producto (URL)</label>
+                        <input asp-for="Imagen" class="form-control" />
+                        <span asp-validation-for="Imagen" class="text-danger"></span>
+                    </div>
+
+                </div>
+
+                <div class="editar-acciones">
+                    <input type="submit" value="Guardar cambios" class="btn-guardar" />
+
+                    <a asp-action="Index" class="btn-volver">
+                        Volver a la tienda
+                    </a>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>
+
+
